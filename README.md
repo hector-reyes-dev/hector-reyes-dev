@@ -1,68 +1,19 @@
-# Héctor Reyes | Strategic Product Maker
+# Héctor Reyes
 
-![image](https://github.com/user-attachments/assets/bfc7c7b0-3da0-4bfe-93c1-31a283f1e29a)
+**Product AI Engineer · Senior Product Engineer**  
+Remote · Mexico (UTC-6) · [hectorcreative.dev](https://hectorcreative.dev) · [LinkedIn](https://linkedin.com/in/hectorreyesdev)
 
-I'm a Product Maker who bridges the gap between conceptual vision and technical execution. My mission is to build digital products that solve real-world problems by merging systems design, software development, and business strategy. I don't just write code; I build systems, design experiences, and take full ownership of a product's success, from the first line of code to the final user validation. _My philosophy is simple: stop consuming, start creating._
+I have 14 years of UI/UX design and 6 years of full-stack engineering. I turn ambiguous business problems into operable, measurable software — keeping deterministic code for rules and permissions, and using LLMs where they add real value.
 
-## 📂 Featured Projects & Achievements
-<table>
-<tr>
-<td width="50%"><a href="https://github.com/hector-reyes-dev/sparks-mobile"><img width="900" height="390" alt="image" src="https://github.com/user-attachments/assets/075b84a6-07c5-4a5a-ad2d-63e8b213e55e" /></a><br><sup><strong>Sparks</strong>: English Learning</sup>
-<td width="50%"><a href="https://www.behance.net/gallery/204468577/Ikni-List-Mobile-App-UI-Design"><img width="900" height="390" alt="image" src="https://github.com/user-attachments/assets/40199f3f-2649-4d28-a973-aefee0db2997" />
-</a><br><sup><strong>Ikni</strong>: Colaborative Shopping Lists</sup></td>
-</tr>
-<tr>
-<td width="50%"><a href="https://github.com/hector-reyes-dev/food-mood-react-native"><img width="900" height="390" alt="image" src="https://github.com/user-attachments/assets/88d6fd9d-4464-4c4a-89d0-19e2824f1057" />
-</a><br><sup><strong>Food Mood</strong>: Recipes App</sup></td>
-<td width="50%"><a href="https://github.com/hector-reyes-dev/watchify-ecommerce"><img width="900" height="390" alt="image" src="https://github.com/user-attachments/assets/966a3c32-5386-4338-9692-b9a9a44ba4cd" />
-</a><br><sup><strong>Watchify</strong>: Netflix Merch Shop</sup></td>
-</tr>
-</table>
+### Selected Work
+- **[plataforma-pagos-residencial](https://plataforma-pagos-residencial.netlify.app)** — Live 0-to-1 PWA (TanStack Start, React 19, TypeScript strict, Supabase RLS/RPC, PostHog without PII). Local branch in progress: AI query assistant with deterministic TypeScript guardrails before Gemini.
+- **solicitudes.iztac2.org** — Community ticketing MVP (Next.js 16, MongoDB Atlas transactions, Auth.js + TOTP, private Cloudflare R2, immutable audit log, explicit public projection). Private repo; public subdomain pending.
+- **[youtube-watchlist-to-notion-scheduler](https://github.com/hector-reyes-dev/youtube-watchlist-to-notion-scheduler)** — Python agent using YouTube Data API v3 and MCP connectors (Notion & Google Calendar) to schedule blocks without collisions.
+- **[hectorcreative.dev](https://hectorcreative.dev)** — Static Astro 7 portfolio, Tailwind v4, Vitest, Stryker mutation testing, `dependency-cruiser`. Weight reduced from 4,507 to 2,500 KiB; Lighthouse 100 across all categories.
+- **[ciriloreyes.com](https://ciriloreyes.com)** — Astro 5 site with a 15-finding technical SEO/GEO plan and AI crawlers verified at HTTP 200.
 
-## 🛠️ My Stack & Skills
-My expertise is T-shaped: deep knowledge in the JavaScript ecosystem and a solid foundation in product design, UX, and business strategy.
+### Focus Areas
+`TypeScript strict` · `React 19 / Next.js / TanStack Start / Astro` · `Python` · `Supabase / MongoDB` · `MCP & Agent Workflows` · `Playwright / Vitest / Stryker` · `PostHog (no PII)`
 
-### 🎨 Design
-
-- System & UI/UX Design: Crafting intuitive, scalable, and accessible user experiences.
-- Prototyping & Validation: From low-fidelity wireframes to high-fidelity, interactive prototypes.
-- Tools: Figma, Affinity Creative Suite, Storybook.
-
-### 💻 Development
-
-- Frontend: React, Next.js, TypeScript, JavaScript, HTML5, CSS3, Three.js.
-- Mobile (Current Focus): React Native, SwiftUI.
-- Backend (Expanding): Node.js, PostgreSQL, GraphQL.
-- Tools & Principles: Git, CI/CD, A/B Testing, Agile Methodologies.
-
-### 🧠 Product & Leadership
-
-- Product Strategy: Defining roadmaps and making data-driven decisions to meet business goals.
-- AI Integration: Leveraging AI and LLMs to accelerate development and create smarter solutions.
-- Technical Mentorship: Empowering other creators by transforming roadblocks into actionable learnings.
-
-## ⭐ Short-Term Goals
-
-- [ ] 🚀 Launch a SaaS Product: Build and ship my first micro-SaaS application from scratch.
-- [ ] 📱 Master Mobile Development: Deepen my expertise in React Native and SwiftUI.
-- [ ] 🇬🇧 Achieve English Fluency: Speak with confidence in professional and technical settings.
-- [ ] 🤖 Explore AI Deeper: Build practical applications using advanced AI/ML models.
-
-## 🤝 How I Work
-
-1. I operate with a high-agency, results-oriented mindset. My process is built on clarity, pragmatism, and a deep respect for time—both mine and yours.
-2. Data over Assumptions: I ground every decision in user behavior metrics and continuous experimentation.
-3. Pragmatic Execution: I prioritize solutions that work and deliver tangible results quickly, without sacrificing quality.
-4. Systemic Thinking: I design for the long term, creating scalable, reusable, and well-documented systems.
-5. Clear Communication: I communicate directly and concisely, focusing on proposing actionable next steps.
-6. I'm always open to collaborating on innovative projects, mentoring ambitious creators, or discussing the future of technology and product design.
-7. If my vision and work resonate with you, I'd love to connect.
-
-<p align="left">
-<a href="mailto:hector@hectorcreative.dev">▸ Email Me</a><br>
-<a href="https://www.hectorcreative.dev/" target="_blank">▸ Review My Portfolio</a><br>
-<a href="https://x.com/hector_reyes_" target="_blank">▸ Let's connect on X</a><br>
-<a href="https://www.linkedin.com/in/hectorreyesdev/" target="_blank">▸ Connect on LinkedIn</a><br>
-</p>
-
-<img width="143" height="88" alt="image" src="https://github.com/user-attachments/assets/c915d5e4-3c1b-4703-b56a-9e14bfe1527a" />
+### Contact
+[Email](mailto:hector@hectorcreative.dev) · [X](https://x.com/hector_reyes_) · [LinkedIn](https://www.linkedin.com/in/hectorreyesdev/)
